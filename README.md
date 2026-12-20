@@ -1,7 +1,7 @@
 \# SQL Course Registration
 
-Ad: Fatima ALiyeva
-Tələbə ID: M2026200793
+Ad: Fatima ALiyeva, Mehriban Isaqova 
+Tələbə ID: M2026200793, M2026200794
 
 DBMS: PostgreSQL
 
