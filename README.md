@@ -22,10 +22,10 @@ DBMS: PostgreSQL
 
 Boş PostgreSQL bazası yaradın və faylları bu ardıcıllıqla işlədin:
 
-
+```
 createdb course_registration
 psql -d course_registration -f schema.sql
 psql -d course_registration -f data.sql
 psql -d course_registration -f queries.sql
-
+```
 
